@@ -78,7 +78,7 @@ Secure-Login-System/
 
 ## 👨‍💻 Author
 
-**Gagandeep H N**
+**Dhanyashree A S**
 
 ---
 ⭐ If you found this project useful, consider giving it a star on GitHub.
