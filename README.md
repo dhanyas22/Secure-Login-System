@@ -62,6 +62,19 @@ Secure-Login-System/
 │   ├── login.html
 │   └── dashboard.html
 ```
+## 📸 Screenshots
+
+### 🏠 Home Page
+![Home](screenshots/1.png)
+
+### 📝 Register Page
+![Register](screenshots/2.png)
+
+### 🔐 Login Page
+![Login](screenshots/3.png)
+
+### 📊 Dashboard
+![Dashboard](screenshots/4.png)
 
 ## 👨‍💻 Author
 
